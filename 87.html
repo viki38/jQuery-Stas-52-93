@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<div class="test" style="padding: 30px;">
+	<p>text</p>
+	<p>text</p>
+	<p>text</p>
+</div>
+<div class="www" style="color: red;">
+	<p>text</p>
+	<p>text</p>
+	<p>text</p>
+</div>
+	</body>
+    <script>
+        $('div').prepend('!').find('p').prepend('?');
+        $('#test').parents('div.www').prepend('!');
+    </script>
+</html>

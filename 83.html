@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<div>
+	<div class="www">
+		<div class="www">
+			<p id="test">text</p>
+		</div>
+	</div>
+</div>
+	</body>
+    <script>
+        $('#test').parents('div.www').prepend('!');
+        $('#test').css('color', 'red');
+    </script>
+</html>

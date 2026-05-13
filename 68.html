@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+		<title></title>
+  <script src="jquery-4.0.0.min.js"></script>
+  <style>
+    #wrapper {
+      width: 200px;
+      height: 100px;
+      margin: 15px;
+      padding: 10px;
+      border: 3px solid red;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <div id="wrapper">wrapper</div>
+  <p id="out3"></p>
+  <p id="out4"></p>
+
+  <script>
+    $(document).ready(function() {
+      let w1 = $('#wrapper').outerWidth();
+      let h1 = $('#wrapper').outerHeight();
+      $('#out3').text('Width (padding + border): ' + w1 + 'px, Height: ' + h1 + 'px');
+
+      let w2 = $('#wrapper').outerWidth(true);
+      let h2 = $('#wrapper').outerHeight(true);
+      $('#out4').text('Width (all margins included): ' + w2 + 'px, Height: ' + h2 + 'px');
+    });
+  </script>
+</body>
+</html>

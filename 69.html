@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+        <style>
+            #parent {
+	width: 150px;
+	border: 1px solid blueviolet;
+}
+#test {
+	margin: 5px;
+	text-align: center;
+	outline: 1px solid green;
+}
+        </style>
+	</head>
+	<body>
+		<div id="parent">
+        <p id="test">text</p>
+        </div>
+        <p id="text1"></p>
+        <p id="text2"></p>
+	</body>
+    <script>
+        let offset = $('#test').offset();
+$('#text1').text(
+	'(OFFSET()) left: ' + offset.left + ', top: ' + offset.top
+);
+let position = $('#test').position();
+$('#text2').text(
+	'(POSITION()) left: ' + position.left + ', top: ' + position.top
+);
+    </script>
+</html>

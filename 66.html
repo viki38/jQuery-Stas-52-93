@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<div id="wrapper">
+        <div id="test">text</div>
+        </div>
+        <p id="one"></p>
+        <p id="two"></p>
+        <p id="three"></p>
+        <p id="four"></p>
+	</body>
+    <script>
+        $(document).ready(function() {
+  let width = $('#wrapper').width(100);
+  let height = $('#wrapper').height(50);
+  $('#one').text('Width: ' + width + 'px, Height: ' + height + 'px');
+});
+    </script>
+</html>

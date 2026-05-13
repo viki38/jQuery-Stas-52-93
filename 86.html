@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<div id="text"><i>text1</i> <b>text2</b> text3 text4</div>
+	</body>
+    <script>
+        $('#text').children().contents().each(function() {
+    console.log($(this).text());
+});
+    </script>
+</html>

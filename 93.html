@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<p>text1</p>
+<p>text2</p>
+<p>text3</p>
+<div>text4</div>
+	</body>
+    <script>
+        function print(elems) {
+	let arr = [];
+	
+	for (let i = 0; i < elems.length; i++) {
+			arr.push(elems[i].innerHTML);
+	}
+	alert(arr.join(' '));
+}
+
+print($('p').toArray().reverse());
+    </script>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<div style="border: 1px solid #ccc; padding: 10px;">
+  <p class="www">www</p>
+</div>
+
+<p>Текст <b>текст</b> пр</p>
+<div>Др <b>жир</b></div>
+
+<div class="test">
+  <b>test</b>
+</div>
+<div>
+  <b>test</b>
+</div>
+
+	</body>
+    <script>
+$('.www').parent().css('color', 'red');
+$('b').parent().css('color', 'red');
+$('b').parent('.test').css('color', 'red');
+    </script>
+</html>

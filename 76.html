@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<script src="jquery-4.0.0.min.js"></script>
+	</head>
+	<body>
+		<li>text</li>
+        <li>text</li>
+        <li><i>bold</i> text</li>
+        <li><i>bold</i> text</li>
+	</body>
+    <script>
+        $('p').has('b').append('???');
+        $('i').css('color', 'red');
+    </script>
+</html>
